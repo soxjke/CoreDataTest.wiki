@@ -1,1 +1,1 @@
-[Node1](https://github.com/soxjke/CoreDataTest/wiki/Tree-node/Tree-node-1)
+[Node1](https://github.com/soxjke/CoreDataTest/wiki/Node1/Tree-node-1)
